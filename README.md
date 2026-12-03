@@ -1,13 +1,18 @@
 ### Hello there 👋🏽
 
-#### I'm Marving, a Full-Stack Developer from Martinique, now living in Montreal, Canada 🇨🇦
+#### I'm Marving, a Full-Stack & AI Developer from Martinique, now living in Montreal, Canada 🇨🇦
 
+I build web, mobile and AI products end to end, and ship them to production.
 
-- ⚙️ Tools I use daily: `Next.js`, `React.js`, `Tailwind`, `Python`, `Postgre SQL with Prisma`, `Typescript`, `Prismic`
-- 🌍 Active in the **React Community**
-- 🏗️ Built: [Love Tales](https://lovetales.ai/), [Freel](https://freel.ca/), [Seowly](https://seowly.com/) and more in my [Portfolio](https://marvingmoreton.com/)
+- ⚙️ Daily stack: `Next.js`, `React.js`, `React Native`, `TypeScript`, `Node.js`, `Python`, `PostgreSQL with Prisma`, `Tailwind`
+- 🤖 AI: `OpenAI`, `Claude`, `LangChain`, `n8n` (LLM pipelines & agents)
+- 🏗️ Built: [Love Tales](https://lovetales.ai/) (AI storybooks), [Seowly](https://seowly.com/) (AI backlink agent), [Freel](https://freel.ca/) and more in my [Portfolio](https://marvingmoreton.com/)
 - 🏝️ Co-founded: [Tourcrib](https://tourcrib.com/) (exited in 2024)
-- 💬 `ping` me about **Development**, **Product Management**, **Indie Hacking**, **Growth Marketing**, or **SEO**
+- 🌍 Active in the **React Community**
+- 🛠️ Available for part-time web, mobile & AI dev → [marvingmoreton.com/ai-software-developer](https://marvingmoreton.com/ai-software-developer)
+- 💬 `ping` me about **software development**, **AI agents**, or **product**
+
+[Portfolio](https://marvingmoreton.com/) · [LinkedIn](https://www.linkedin.com/in/marvingmoreton/) · [Malt (EU)](https://www.malt.fr/profile/marving)
 
 <div align="center">
   <a href="https://commit-history.com/MarvingMoreton">
